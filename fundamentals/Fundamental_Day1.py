@@ -61,6 +61,7 @@ ab, cb, db = 'first variable', 'second variable', 'third variable'
 
 xx=xy=xz = 'Orange'
 
+
 print(ab,cb,db)
 print(xx,xy,xz)
 

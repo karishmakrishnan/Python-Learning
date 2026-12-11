@@ -13,3 +13,10 @@ print(salary)
 # print(emp_id)
 # print(department)
 # print(salary)
+
+source_server, target_server, database_name, migration_status = "OnPremSQL01", "AzureSQL01", "CustomerDB", "Pending"
+
+print(source_server)
+print(target_server)
+print(database_name)
+print(migration_status)

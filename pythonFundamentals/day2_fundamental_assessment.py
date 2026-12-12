@@ -148,3 +148,21 @@ print("Finance Db is approved:", "FinanceDB" in approved_databases)
 print("Inventory DB is not approved:", "Inventory" not in approved_databases )
 print("Azure is in server name:", "Azure" in server_name)
 print("HRDB is approved:", "HRDB" in approved_databases)
+
+source_records = [101, 102, 103]
+target_records = [101, 102, 103]
+backup_records = source_records
+manager_id = None
+
+# Tasks
+# 1. Check equality of source and target contents.
+# 2. Check whether source and target are the same object.
+# 3. Check whether backup and source are the same object.
+# 4. Check manager_id is None.
+# 5. Explain == versus is.
+
+print(source_records == target_records)
+print(source_records is target_records)
+print(backup_records is source_records)
+print(manager_id == None)
+# == checkes the values and is checks the object, so even if the values are equal but objects are different then is will return false

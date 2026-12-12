@@ -47,3 +47,19 @@ print("is_activetype: ", type(is_active))
 
 # 3. Explain why bool("False") returns True. by default bool will return True for all string and if it is 0 then false
 
+# Given data / starter
+# primary_server = "SQLSERVER01"
+# secondary_server = "SQLSERVER02"
+
+# Tasks
+# 1. Print original values.
+# 2. Swap with one statement and print the new values.
+# 3. Explain why this does not perform an actual SQL failover.
+# Your file: day1_q3.py   |   Status: [ ] Not started  [ ] Done  [ ] Reviewed
+
+primary_server = "SQLSERVER01"
+secondary_server = "SQLSERVER02"
+
+print(primary_server, secondary_server)
+primary_server, secondary_server  = secondary_server, primary_server
+primary_server(primary_server, secondary_server)

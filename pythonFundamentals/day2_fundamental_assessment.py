@@ -11,3 +11,39 @@ salary = 85000.75
 is_active = True
 mangr_id = None
 
+# A CSV import provides all values as text.
+# Given data / starter
+# employee_id = "1001"
+# salary = "85000.75"
+# experience = "4.9"
+# is_active = "True"
+
+# Tasks
+# 1. Convert ID to int, salary and experience to float, and is_active to a Boolean by interpreting the text correctly.
+# 2. Print values and types.
+# 3. Explain why bool("False") returns True. by default bool will return True for all string and if it is 0 then false
+# Your file: day1_q2.py   |   Status: [ ] Not started  [ ] Done  [ ] Reviewed
+employee_id = "1001"
+salary = "85000.75"
+experience = "4.9"
+is_active = "True"
+
+# type() - data type
+# int(), float(), bool(), NoneType()
+
+employee_id = int(employee_id)
+salary = float(salary)
+experience = float(experience)
+is_active = bool(is_active)
+
+print("employee id: ", employee_id, end='')
+print("emp type: ", type(employee_id))
+print("salary: ",salary)
+print("salary type: ", type(salary))
+print("experience: ",experience)
+print("experience type: ", type(experience))
+print("is_active: ",is_active)
+print("is_activetype: ", type(is_active))
+
+# 3. Explain why bool("False") returns True. by default bool will return True for all string and if it is 0 then false
+

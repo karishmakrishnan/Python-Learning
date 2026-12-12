@@ -35,6 +35,9 @@ approved_databases = ["CustomerDB", "FinanceDB", "SalesDB"]
 
 source_records = int(source_records)
 target_records = int(target_records)
+source_database_size  = float(source_database_size)
+target_database_size = float(target_database_size)
+migration_duration  = float(migration_duration)
 is_match = source_records == target_records
 is_approved = database_name in approved_databases
 is_allowded = migration_duration <= allowed_downtime

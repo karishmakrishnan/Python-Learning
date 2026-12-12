@@ -134,3 +134,17 @@ print(database_online == True and active_blocking == False)
 print(cpu_usage >=70 and cpu_usage <=95)
 
 
+approved_databases = ["CustomerDB", "FinanceDB", "SalesDB", "HRDB"]
+server_name = "AzureSQLServer01"
+
+# Tasks
+# 1. Check FinanceDB is approved.
+# 2. Check InventoryDB is not approved.
+# 3. Check Azure is in server_name.
+# 4. Perform a case-insensitive check for azure.
+# 5. Check HRDB is approved.
+
+print("Finance Db is approved:", "FinanceDB" in approved_databases)
+print("Inventory DB is not approved:", "Inventory" not in approved_databases )
+print("Azure is in server name:", "Azure" in server_name)
+print("HRDB is approved:", "HRDB" in approved_databases)

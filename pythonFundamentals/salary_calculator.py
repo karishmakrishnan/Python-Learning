@@ -22,7 +22,7 @@ increment_percent = int(input("What is increment %: "))
 increment = current_salary * increment_percent / 100
 updated_salary = current_salary + increment
 
-print(f"The updated salary of employee {emp_name} is {updated_salary:2f}")
+print(f"The updated salary of employee {emp_name} is {updated_salary:.2f}")
 
 
 

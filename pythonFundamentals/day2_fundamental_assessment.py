@@ -113,3 +113,24 @@ print(complete_batch_count)
 print(leftover_database)
 print(migrated_databases)
 print(pending_database)
+
+cpu_usage = 92
+memory_usage = 75
+data_io_usage = 88
+database_online = True
+active_blocking = False
+
+# Tasks
+# 1. Check CPU > 80.
+# 2. Check CPU > 80 and Data IO > 80.
+# 3. Check CPU > 90 or memory > 90.
+# 4. Check online and no active blocking.
+# 5. Check CPU is between 70 and 95 inclusive.
+
+print(cpu_usage > 80)
+print(cpu_usage >80 and data_io_usage > 80)
+print(cpu_usage > 90 or memory_usage > 90)
+print(database_online == True and active_blocking == False)
+print(cpu_usage >=70 and cpu_usage <=95)
+
+

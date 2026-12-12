@@ -62,4 +62,4 @@ secondary_server = "SQLSERVER02"
 
 print(primary_server, secondary_server)
 primary_server, secondary_server  = secondary_server, primary_server
-primary_server(primary_server, secondary_server)
+print(primary_server, secondary_server)

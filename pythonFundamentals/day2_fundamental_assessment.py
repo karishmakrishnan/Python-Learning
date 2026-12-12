@@ -88,3 +88,28 @@ print(a == c) #false
 print(type(a)) #int
 print(type(b)) #float
 print(int(c) == a) #true
+
+# Given data / starter
+# total_databases = 125
+# databases_per_batch = 10
+# migrated_databases = 45
+
+# Tasks
+# 1. Find complete batches using // and leftover databases using %.
+# 2. Find total batches including a partial batch.
+# 3. Increase migrated_databases by 20 using +=.
+# 4. Calculate pending databases.
+# 1 & 2 are confusing
+
+total_databases = 125
+databases_per_batch = 10
+migrated_databases = 45
+complete_batch_count = total_databases // databases_per_batch
+leftover_database = total_databases % databases_per_batch
+migrated_databases +=20
+pending_database = total_databases - migrated_databases
+
+print(complete_batch_count)
+print(leftover_database)
+print(migrated_databases)
+print(pending_database)

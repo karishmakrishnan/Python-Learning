@@ -63,3 +63,28 @@ secondary_server = "SQLSERVER02"
 print(primary_server, secondary_server)
 primary_server, secondary_server  = secondary_server, primary_server
 print(primary_server, secondary_server)
+
+# 3. Explain why this does not perform an actual SQL failover. - this is variable swaping not actual failover
+# Given data / starter
+# a = 10
+# b = 10.0
+# c = "10"
+# print(a == b)
+# print(a == c)
+# print(type(a))
+# print(type(b))
+# print(int(c) == a)
+
+# Tasks
+# 1. Write the output of each print statement.
+# 2. Explain value equality versus type equality.
+# Your file: day1_q4.py   |   Status: [ ] Not started  [ ] Done  [ ] Reviewed
+
+a = 10
+b = 10.0
+c = "10"
+print(a == b) #true
+print(a == c) #false
+print(type(a)) #int
+print(type(b)) #float
+print(int(c) == a) #true

@@ -166,3 +166,16 @@ print(source_records is target_records)
 print(backup_records is source_records)
 print(manager_id == None)
 # == checkes the values and is checks the object, so even if the values are equal but objects are different then is will return false
+
+a = 10
+b = 20
+c = 30
+print(a < b and b < c) # true
+print(a > b or c > b) # true
+print(not (a == 10)) #false
+print(10 in [10, 20, 30]) #true
+print("10" in [10, 20, 30]) #false
+
+# Tasks
+# 1. Predict each output.
+# 2. Run and compare; explain any incorrect prediction.

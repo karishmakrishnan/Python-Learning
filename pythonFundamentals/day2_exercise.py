@@ -105,3 +105,20 @@ if cpu_usage >= 0 and cpu_usage <=100:
 else:
     print("Value outside the accepted range, REJECTED!!")
     cpu_usage  = 0
+
+#  15  Running batch total
+# Loop over [1500,2000,1800,2500,1200]. Print each value, sum the records, and count batches with more than 1800 records.
+# Status: [ ] To do   [ ] Attempted   [ ] Reviewed
+
+batch_total = [1500,2000,1800,2500,1200]
+
+sum = 0
+count = 0
+
+for batch in batch_total:
+    print("Batch values: ", batch)
+    sum += batch
+    if batch > 1800:
+        count += 1
+print(f"The Sum of record is {sum}")
+print(f"The batch with more that 1800: {count}")

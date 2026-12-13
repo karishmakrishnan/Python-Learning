@@ -122,3 +122,20 @@ for batch in batch_total:
         count += 1
 print(f"The Sum of record is {sum}")
 print(f"The batch with more that 1800: {count}")
+
+# 16  Break on failure
+# Process ["Completed","Completed","Failed","Completed"]. 
+# Print each completed batch, stop at first failure, and show how many completed before failure.
+# Status: [ ] To do   [ ] Attempted   [ ] Reviewed
+
+process = ["Completed","Completed","Failed","Completed"]
+count = 0
+for batch in range(len(process)):
+    if process[batch] == "Completed":
+        print(f"The batch {batch} is completed")
+        count += 1
+    if process[batch]  == "Failed":
+        print("Batch proccessing failed")
+        break;
+print(f"The completed batch count before failure: {count}")
+

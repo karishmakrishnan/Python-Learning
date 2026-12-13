@@ -139,3 +139,17 @@ for batch in range(len(process)):
         break;
 print(f"The completed batch count before failure: {count}")
 
+# 17  Continue invalid IDs
+# Loop through [101,None,103,None,105]. Skip missing IDs with continue, print processed IDs, and count skipped records.
+# Status: [ ] To do   [ ] Attempted   [ ] Reviewed
+
+
+IDs = [101,None,103,None,105]
+count = 0
+for id in IDs:
+    if id is None:
+        count += 1
+        continue
+    else:
+        print(f"The ID {id} is proccessed")
+print(f"There are {count} missing IDs")

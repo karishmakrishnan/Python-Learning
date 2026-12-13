@@ -36,3 +36,21 @@ if db_name in approved_list:
                     print("The data migration completed Successfully")
                 else:
                     print("In progress with migration of count ", src_cnt - tag_cnt)
+
+# Compare two environments
+# Given source counts [100,200,300,400] and
+# target counts [100,190,300,390], use range and
+# indexing to report mismatched batch numbers,
+# difference per batch, and total difference.
+
+source_count = [100,200,300,400]
+target_count = [100,190,300,390]
+sum_of_bact_diff = 0
+for i in range(len(source_count)):
+    if(source_count[i] == target_count[i]):
+        print("Batches are matching")
+    else:
+        difference = source_count[i] - target_count[i]
+        sum_of_bact_diff += difference
+        print(f"For the batch {i} the misscount is {difference}")
+print("Total difference: ", sum_of_bact_diff)

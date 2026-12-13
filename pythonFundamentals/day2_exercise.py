@@ -153,3 +153,22 @@ for id in IDs:
     else:
         print(f"The ID {id} is proccessed")
 print(f"There are {count} missing IDs")
+
+# 18  Pass behavior
+# Predict outputs of break, continue, and pass when i==3 in range(1,6). Run each and explain why the output differs.
+# Status: [ ] To do   [ ] Attempted   [ ] Reviewed
+
+for i in range(1,6): # 1-5 it will iterate
+    pass # pass will skip the loop
+    if i > 3:
+        print(i) # print once condition is met
+    if i == 3:
+        continue # skip the step once the condition is met
+    if i == 4:
+        break  # break from the loop and go out of it
+
+# 19  Migration percentage
+# Given total=150 and migrated=95, calculate progress percentage and remaining databases.
+# Classify progress as Completed (100%), In Progress (>0), or Not Started (0).
+# Status: [ ] To do   [ ] Attempted   [ ] Reviewed
+

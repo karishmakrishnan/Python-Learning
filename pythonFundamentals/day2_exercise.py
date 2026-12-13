@@ -198,3 +198,21 @@ while index != max:
         if s == "Success":
             print("Attempt Succeeded")
             break
+
+
+completed = True
+online = True
+source_count = 250000
+target_count = 249500
+
+if completed:
+    if online:
+        if source_count == target_count:
+            print("Migration Successful")
+        else:
+            print("Migration Failed: Record Count Mismatch")
+            print("Difference:", source_count - target_count)
+    else:
+        print("Database is Offline")
+else:
+    print("Migration Incomplete")

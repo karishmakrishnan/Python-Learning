@@ -183,3 +183,18 @@ elif progress_percent > 0:
     print(f"Migration is in progress: {progress_percent:.3f}% completed")
 else:
     print("Migration is not yet started")
+
+# 20  While retries
+# Simulate retry attempts using a list of statuses ["Failed","Failed","Success"]. 
+# Use a while loop with index and a maximum of 3 attempts; stop on Success and print attempt count.
+# Status: [ ] To do   [ ] Attempted   [ ] Reviewed
+
+max = 3
+index = 0
+statuses = ["Failed","Failed","Success"]
+while index != max:
+    for s in statuses:
+        index += 1
+        if s == "Success":
+            print("Attempt Succeeded")
+            break

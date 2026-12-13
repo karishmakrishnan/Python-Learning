@@ -54,3 +54,34 @@ for i in range(len(source_count)):
         sum_of_bact_diff += difference
         print(f"For the batch {i} the misscount is {difference}")
 print("Total difference: ", sum_of_bact_diff)
+
+# 25  Daily ingest target
+# Given daily counts [900,1100,0,1500,1250], 
+# print days below a target of 1000; skip zero-record days as missing data, 
+# and calculate average over valid days only.
+
+daily_count = [900,1100,0,1500,1250]
+day = 0
+for target in daily_count:
+    if target < 1000:
+        print("Target:", target)
+    if target == 0:
+        continue
+
+# First failed quality check
+# Given checks [True,True,True,False,True], 
+# stop at the first False using break; 
+# print its 1-based position and how many checks passed.
+
+checks = [True,True,True,False,True]
+
+i = 0
+count = 0
+while i < len(checks):
+    if checks[i]:
+        count += 1
+        print(f"The check {i+1} passed")
+    else:
+        break
+    i += 1
+print(f"The total number of check passed: {count}")

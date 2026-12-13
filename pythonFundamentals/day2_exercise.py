@@ -85,4 +85,23 @@ if completed == False:
     else:
         print("Migration is not successfull and the count diffrence is: ", source_count-target_count)
     print("MIgration Failed")
-    
+
+# 14  CPU classification
+# Accept CPU usage as float. Reject values outside 0-100. 
+# Otherwise classify >=90 Critical, >=75 High, >=50 Moderate, else Normal.
+# Status: [ ] To do   [ ] Attempted   [ ] Reviewed
+cpu_usage = float(input("Enter the cpu usage: "))
+# print(cpu_usage)
+if cpu_usage >= 0 and cpu_usage <=100:
+    print("Accepted CPU Range!!!")
+    if cpu_usage >= 90:
+        print("Critical State")
+    elif cpu_usage >=75:
+        print("High Usage")
+    elif cpu_usage >= 50:
+        print("Moderate Usage")
+    else:
+        print("Normal State")
+else:
+    print("Value outside the accepted range, REJECTED!!")
+    cpu_usage  = 0

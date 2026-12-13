@@ -172,3 +172,14 @@ for i in range(1,6): # 1-5 it will iterate
 # Classify progress as Completed (100%), In Progress (>0), or Not Started (0).
 # Status: [ ] To do   [ ] Attempted   [ ] Reviewed
 
+total_db = 150
+migrated = 95
+progress_percent = (migrated/total_db)* 100
+remaining_db = total_db - migrated
+
+if progress_percent == 100:
+    print("Migration completed")
+elif progress_percent > 0:
+    print(f"Migration is in progress: {progress_percent:.3f}% completed")
+else:
+    print("Migration is not yet started")

@@ -71,28 +71,33 @@ online   = True
 source_count=250000
 target_count=249500
 
-if completed == True:
+if completed:
     print("Migration completed")
-if online == True:
+if online:
     print("Database is online")
 else:
     print("Database is offline")
 
-completed = False
-if completed == False:
-    if source_count == target_count:
-        print("Migration Success")
+
+completed = True
+online   = True
+source_count=250000
+target_count=249500
+# completed = False
+if completed:   # if True: nested if 
+    if source_count == target_count:  #false
+        print("Migraion Success")
     else:
         print("Migration is not successfull and the count diffrence is: ", source_count-target_count)
     print("MIgration Failed")
 
 # 14  CPU classification
-# Accept CPU usage as float. Reject values outside 0-100. 
+# Accept CPU usage as float. Reject values outside 0-100. -56 
 # Otherwise classify >=90 Critical, >=75 High, >=50 Moderate, else Normal.
 # Status: [ ] To do   [ ] Attempted   [ ] Reviewed
 cpu_usage = float(input("Enter the cpu usage: "))
 # print(cpu_usage)
-if cpu_usage >= 0 and cpu_usage <=100:
+if cpu_usage >= 0 and cpu_usage <=100: #
     print("Accepted CPU Range!!!")
     if cpu_usage >= 90:
         print("Critical State")
@@ -110,29 +115,29 @@ else:
 # Loop over [1500,2000,1800,2500,1200]. Print each value, sum the records, and count batches with more than 1800 records.
 # Status: [ ] To do   [ ] Attempted   [ ] Reviewed
 
-batch_total = [1500,2000,1800,2500,1200]
+batch_total = [1500,2000,1800,2500,1200] 
 
 sum = 0
 count = 0
 
-for batch in batch_total:
+for batch in batch_total:  # for val in vals
     print("Batch values: ", batch)
-    sum += batch
+    sum += batch # sum = sum+batch sum = 0+1500 --1500+2000+1800+2500
     if batch > 1800:
-        count += 1
-print(f"The Sum of record is {sum}")
+        count += 1  
+print(f"The Sum of record is {sum}") #prin
 print(f"The batch with more that 1800: {count}")
 
 # 16  Break on failure
 # Process ["Completed","Completed","Failed","Completed"]. 
 # Print each completed batch, stop at first failure, and show how many completed before failure.
 # Status: [ ] To do   [ ] Attempted   [ ] Reviewed
-
-process = ["Completed","Completed","Failed","Completed"]
+#            0           1          2         3
+process = ["Completed","Completed","Failed","Completed"]    #range(start=0, stop, step=1) range(1,6,1) --> 1,2,3 range(4)
 count = 0
-for batch in range(len(process)):
+for batch in range(len(process)):  
     if process[batch] == "Completed":
-        print(f"The batch {batch} is completed")
+        print(f"The batch {batch+1} is completed")
         count += 1
     if process[batch]  == "Failed":
         print("Batch proccessing failed")
@@ -157,6 +162,10 @@ print(f"There are {count} missing IDs")
 # 18  Pass behavior
 # Predict outputs of break, continue, and pass when i==3 in range(1,6). Run each and explain why the output differs.
 # Status: [ ] To do   [ ] Attempted   [ ] Reviewed
+
+# for i range(9):
+#     pass
+
 
 for i in range(1,6): # 1-5 it will iterate
     pass # pass will skip the loop
@@ -216,3 +225,10 @@ if completed:
         print("Database is Offline")
 else:
     print("Migration Incomplete")
+
+
+
+# if condition: if True:
+#     statemt 
+# else:
+#     statmt

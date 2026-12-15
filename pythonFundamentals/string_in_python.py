@@ -24,3 +24,7 @@ def start_etl():
 # Output:
 
 # ETL Process Started
+def validate_table(table_name):
+    print("Validating table:", table_name)
+
+validate_table("Customers")

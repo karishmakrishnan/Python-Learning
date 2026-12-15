@@ -15,3 +15,12 @@ print(customer_name.upper())
 print(customer_name.strip().title())
 print(customer_name.strip().capitalize())
 print(customer_name.find("sulo"))
+
+def start_etl():
+    print("ETL Process Started")
+
+# start_etl()
+
+# Output:
+
+# ETL Process Started

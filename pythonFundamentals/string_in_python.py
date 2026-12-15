@@ -38,4 +38,11 @@ difference = calculate_difference(1500, 1450)
 
 print(difference)
 
-Output: 50
+# Output: 50
+
+def migration_status(table, source_count, target_count):
+    print(table, source_count, target_count)
+
+# We can call it using keyword arguments:
+
+migration_status(target_count=950, table="Customers", source_count=1000)

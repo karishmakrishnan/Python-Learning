@@ -1,0 +1,16 @@
+str1 = "Hello World"
+
+for i in range(len(str1)):
+    print(str1[i])
+print(str1[-1])
+
+print(str1[0:5])
+print(str1[:7])
+print(str1[::2])
+
+customer_name = " kARISHMA kRISHNAN "
+
+print(customer_name.strip())
+print(customer_name.upper())
+print(customer_name.strip().title())
+print(customer_name.strip().capitalize())

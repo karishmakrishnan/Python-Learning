@@ -46,3 +46,13 @@ def migration_status(table, source_count, target_count):
 # We can call it using keyword arguments:
 
 migration_status(target_count=950, table="Customers", source_count=1000)
+
+
+def total_records(*counts):
+    return sum(counts)
+
+# Function call:
+
+result = total_records(1000, 1500, 2000, 500)
+
+print(result)

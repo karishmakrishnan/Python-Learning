@@ -28,3 +28,14 @@ def validate_table(table_name):
     print("Validating table:", table_name)
 
 validate_table("Customers")
+
+def calculate_difference(source_count, target_count):
+    return source_count - target_count
+
+# Function call:
+
+difference = calculate_difference(1500, 1450)
+
+print(difference)
+
+Output: 50

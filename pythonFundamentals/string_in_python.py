@@ -56,3 +56,21 @@ def total_records(*counts):
 result = total_records(1000, 1500, 2000, 500)
 
 print(result)
+
+def employee_details(**kwargs):
+    print(kwargs.get("name"))
+    print(kwargs.get("role"))
+
+# Function call:
+
+employee_details(name="Karishma", role="DBA")
+
+# Output:
+
+# Karishma
+
+# DBA
+
+def function_name(*args, **kwargs):
+    pass
+# The *args parameter comes before **kwargs.

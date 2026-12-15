@@ -74,3 +74,6 @@ employee_details(name="Karishma", role="DBA")
 def function_name(*args, **kwargs):
     pass
 # The *args parameter comes before **kwargs.
+
+multiply  = lambda  num, num1: num*num1
+check_even = lambda num: "Even" if num % 2 == 0 else "Odd"

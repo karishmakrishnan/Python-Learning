@@ -49,3 +49,20 @@ with open('C:\\Users\\karishma.k.krishnan\\Desktop\\Python\\pythonFundamentals\\
 with open('C:\\Users\\karishma.k.krishnan\\Desktop\\Python\\pythonFundamentals\\filehandling\\user.txt') as file:
     for line in file:
         print(line.strip())
+
+# ETL using file
+with open("employees.txt", "r") as source:
+    with open("updated_employees.txt", "w") as target:
+
+        for line in source:
+            employee = line.strip().split(",")
+
+            emp_id = employee[0]
+            emp_name = employee[1]
+            salary = int(employee[2])
+
+            updated_salary = salary * 1.10
+
+            new_record = f"{emp_id},{emp_name},{updated_salary}\n"
+
+            target.write(new_record)

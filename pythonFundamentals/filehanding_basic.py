@@ -84,3 +84,18 @@ with open("employees.txt", "r") as source:
                 new_record = f"{emp_id},{emp_name},{updated_salary}\n"
 
                 target.write(new_record)
+
+# error handling in ETLwith open("employees.txt", "r") as source:
+
+    for line in source:
+
+        employee = line.strip().split(",")
+
+        emp_name = employee[1]
+
+        try:
+            salary = int(employee[2])
+            print(emp_name, salary)
+
+        except ValueError:
+            print(f"Invalid salary for {emp_name}")

@@ -12,3 +12,40 @@ else:
     print("File is getting opened")
 print(data)
 file.close()
+
+# using with open() for atumatic file closing
+print("Using with open")
+with open('C:\\Users\\karishma.k.krishnan\\Desktop\\Python\\pythonFundamentals\\filehandling\\text.txt','r') as file_read:
+    data = file_read.read()
+    print(data)
+# we are not closing the file manually/better approach for the real world python programming
+
+# write data to file, if file is not present it will be created
+with open('C:\\Users\\karishma.k.krishnan\\Desktop\\Python\\pythonFundamentals\\filehandling\\validation.txt', 'w') as validationfile:
+    validationfile.write('Source Count = 1000')
+    validationfile.write('Target Count =   12000')
+    # data = validationfile.read() will get error as file is not opening in read mode
+    print(data)
+with open('C:\\Users\\karishma.k.krishnan\\Desktop\\Python\\pythonFundamentals\\filehandling\\validation.txt', 'r') as validation_read:
+    data = validation_read.read()
+    print(data)
+# adding the content to the end of a file using 'a'(append)
+with open('C:\\Users\\karishma.k.krishnan\\Desktop\\Python\\pythonFundamentals\\filehandling\\validation.txt', 'a') as validation_update:
+    validation_update.write("\nThe validation is not passed\n")
+    validation_update.write("There is mismatch identified\n")
+
+with open('C:\\Users\\karishma.k.krishnan\\Desktop\\Python\\pythonFundamentals\\filehandling\\validation.txt', 'r') as validation_read:
+    data = validation_read.read()
+    print(data)
+
+with open('C:\\Users\\karishma.k.krishnan\\Desktop\\Python\\pythonFundamentals\\filehandling\\validation.txt', 'r') as file:
+    data = file.readline()
+    file.seek(0) # go to the 0th line 
+    data1 = file.readlines()
+
+    print(data)
+    print(data1)
+
+with open('C:\\Users\\karishma.k.krishnan\\Desktop\\Python\\pythonFundamentals\\filehandling\\user.txt') as file:
+    for line in file:
+        print(line.strip())

@@ -66,3 +66,21 @@ with open("employees.txt", "r") as source:
             new_record = f"{emp_id},{emp_name},{updated_salary}\n"
 
             target.write(new_record)
+
+# ETL with filtering
+with open("employees.txt", "r") as source:
+    with open("filtered_employees.txt", "w") as target:
+
+        for line in source:
+            employee = line.strip().split(",")
+
+            emp_id = employee[0]
+            emp_name = employee[1]
+            salary = int(employee[2])
+
+            if salary > 50000:
+                updated_salary = salary * 1.10
+
+                new_record = f"{emp_id},{emp_name},{updated_salary}\n"
+
+                target.write(new_record)

@@ -66,8 +66,18 @@ for num in numbers:
 
 print(count)
 
-# 7. Dictionaries — Create a dictionary for an employee with name, role and salary. Add a department key, update salary and safely retrieve a missing key. 
+# 7. Dictionaries — Create a dictionary for an employee with name, role and salary. 
+# Add a department key, update salary and safely retrieve a missing key. 
 
+employee = {
+    "name" : "Karishma",
+    "role" : "Analyst",
+    "salary" : 50000,
+}
+
+employee["department"] = "IT"
+employee["salary"] = 70000
+print(employee.get("experience"))
 # 8. Dictionaries — Given a dictionary of subject marks, calculate the total and average marks. 
 
 # 9. Sets — Given two lists, find the common values and the values that appear in only one list. 

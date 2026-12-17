@@ -80,6 +80,22 @@ employee["salary"] = 70000
 print(employee.get("experience"))
 # 8. Dictionaries — Given a dictionary of subject marks, calculate the total and average marks. 
 
+subjects = {
+    "math": 90,
+    "physics": 85,
+    "biology": 95
+}
+avg_mark = 0
+total_mark = 0
+count = 0
+print(subjects.values())
+for value in subjects.values():
+    total_mark += value
+    count += 1
+avg_mark = total_mark//count
+print(total_mark)
+print(avg_mark)
+
 # 9. Sets — Given two lists, find the common values and the values that appear in only one list. 
 
 # 10. Concepts — Explain mutability, indexing, ordering and duplicate handling for list, tuple, set and dictionary. 

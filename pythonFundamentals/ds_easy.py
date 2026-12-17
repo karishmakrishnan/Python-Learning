@@ -53,7 +53,18 @@ print(rev_list)
 
 # 5. Tuples — Explain the difference between a list and a tuple. Give one practical situation where a tuple is preferable. 
 
+#list is mutable ds and tuple is immutable means we cannot change tuple once it is created, so tuple is usefull where we can keep all the constant value which we dont change
+# ()--tuple, [] -- list
+
 # 6. Tuples — Given a tuple of numbers, count how many times a specified value occurs. 
+numbers = (11,34,1,11,8,9,11,11)
+n = 11
+count = 0
+for num in numbers:
+    if num == n:
+        count += 1
+
+print(count)
 
 # 7. Dictionaries — Create a dictionary for an employee with name, role and salary. Add a department key, update salary and safely retrieve a missing key. 
 

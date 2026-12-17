@@ -1,0 +1,55 @@
+# 1. Lists — Create a list of 10 numbers. Print the first three, last three, and every second element using slicing. 
+# [start:stop:step]
+        # 0,1,2,3,4,5,6,7,8,9
+list1 = [1,2,3,4,5,6,7,8,9,10] #list1.max() -->10 min() --1
+print(max(list1))
+print(min(list1))
+
+print(list1[0:3])
+print(list1[7:10])
+print(list1[1::2])
+
+# 2. Lists — Write a function that returns the largest and smallest values in a list without using max() or min(). 
+# DOnt Repeat Yourself --DRY
+def min_max(list2): #[1,2,3,4,5,6,7,8,9,10]
+    large = list2[0] # 1
+    small = list2[0] #1
+    for num in list2:
+        if num > large:
+            large = num
+        if num < small:
+            small = num
+    print("Small: ", small)
+    print("Large: ", large)
+    return (small, large)
+
+min_val, max_val = min_max([1,2,3,4,5,6,7,8,9,10, -2, 234])
+
+
+# 3. Lists — Remove all duplicate values from a list while preserving the original order. 
+# [1,2,1,4,6,7,2,8,3,1,3] -->1,2,4,6,7,8,3
+
+list2 = [1,2,1,4,6,7,2,8,3,1,3]  
+# deduplicate = set(list2)
+
+deduplicate = list()  # l1 = [] {} 
+for num in list2:
+    if num not in deduplicate:
+        deduplicate.append(num)
+print("deduplicate:", deduplicate)
+
+
+# 4. Lists — Reverse a list without using reverse() or slicing with [::-1]. 
+
+# 5. Tuples — Explain the difference between a list and a tuple. Give one practical situation where a tuple is preferable. 
+
+# 6. Tuples — Given a tuple of numbers, count how many times a specified value occurs. 
+
+# 7. Dictionaries — Create a dictionary for an employee with name, role and salary. Add a department key, update salary and safely retrieve a missing key. 
+
+# 8. Dictionaries — Given a dictionary of subject marks, calculate the total and average marks. 
+
+# 9. Sets — Given two lists, find the common values and the values that appear in only one list. 
+
+# 10. Concepts — Explain mutability, indexing, ordering and duplicate handling for list, tuple, set and dictionary. 
+

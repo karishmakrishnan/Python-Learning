@@ -112,3 +112,4 @@ print(inl1_notinl2_inl2_notinl1)
 
 # 10. Concepts — Explain mutability, indexing, ordering and duplicate handling for list, tuple, set and dictionary. 
 
+# mutable means - changesble, index - position values starts from 0 ordering means position  set cannot have duplicate dictionary cant have duplicate key

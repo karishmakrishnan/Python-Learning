@@ -98,5 +98,17 @@ print(avg_mark)
 
 # 9. Sets — Given two lists, find the common values and the values that appear in only one list. 
 
+l1 = [1,3,5,8,9]
+l2 = [6,1,8,88,11,5,2,3]
+
+common = set(l1) & set(l2)
+print(common)
+combining = set(l1) | set(l2)
+print(combining)
+present_in_l1 = set(l1) - set(l2)
+print(present_in_l1)
+inl1_notinl2_inl2_notinl1 = set(l1) ^ set(l2)
+print(inl1_notinl2_inl2_notinl1)
+
 # 10. Concepts — Explain mutability, indexing, ordering and duplicate handling for list, tuple, set and dictionary. 
 

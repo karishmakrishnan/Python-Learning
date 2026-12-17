@@ -29,7 +29,7 @@ min_val, max_val = min_max([1,2,3,4,5,6,7,8,9,10, -2, 234])
 # 3. Lists — Remove all duplicate values from a list while preserving the original order. 
 # [1,2,1,4,6,7,2,8,3,1,3] -->1,2,4,6,7,8,3
 
-list2 = [1,2,1,4,6,7,2,8,3,1,3]  
+list2 = [1,2,1,4,6,7,2,8,3,1,3]  # 
 # deduplicate = set(list2)
 
 deduplicate = list()  # l1 = [] {} 
@@ -40,6 +40,16 @@ print("deduplicate:", deduplicate)
 
 
 # 4. Lists — Reverse a list without using reverse() or slicing with [::-1]. 
+ #     -7    -6  -5   -4   -3   -2   -1
+ #       0  1  2  3  4  5  6  
+
+list3 = [1, 2, 4, 6, 7, 8, 3]  # -->[3,8,7,6,4,2,1] == len(l3) - 7 ||6, -1, -1    LIS3[i] --->3 
+
+# range(start, stop, step) -->  len(list3) -1 , -1, -1
+rev_list = []  #[3,8,]
+for i in range(len(list3)  -1, -1,-1):
+    rev_list.append(list3[i])
+print(rev_list)
 
 # 5. Tuples — Explain the difference between a list and a tuple. Give one practical situation where a tuple is preferable. 
 

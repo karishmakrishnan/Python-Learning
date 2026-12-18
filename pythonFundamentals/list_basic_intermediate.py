@@ -108,3 +108,16 @@ print(interleave)
 # 11. Find the longest consecutive run of the same value. Example: [1,1,2,2,2,3] → value 2, length 3. 
 
 # 12. Return a list where each element is the product of all other elements. Do not use division. 
+
+l1 =[ 1,2,3,4,5]
+is_multiple = True
+for i in range(len(l1)):
+    k = i+1
+    for k in range(len(l1)):
+        if l1[k]%l1[i] != 0:
+            is_multiple = False
+            break
+if is_multiple:
+    print("list where each element is the product of all other elements")
+else:
+    print("Its not multiple")

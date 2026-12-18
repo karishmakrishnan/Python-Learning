@@ -82,6 +82,13 @@ k = 2
 for i in range(0,len(l3), k):
     chunkz.append(l3[i:k+i])
 # 10. Interleave two lists. Example: [1,2,3] and ['a','b','c'] → [1,'a',2,'b',3,'c']. Explain how you handle different lengths. 
+l1 = [1,2,3]
+s1 = ['a','b','c']
+interleave = []
+for i in range(len(l1)):
+    interleave.append(l1[i])
+    interleave.append(s1[i])
+print(interleave)
 
 # 11. Find the longest consecutive run of the same value. Example: [1,1,2,2,2,3] → value 2, length 3. 
 

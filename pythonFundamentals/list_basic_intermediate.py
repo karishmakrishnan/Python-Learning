@@ -67,7 +67,14 @@ n = 4
 l3 = [num for num in l3 if num != n]
 print(l3)
 # 8. Return the elements at even indexes in a new list. 
-
+l3 = [1,3,4,2,3,4,4,5,6,7,8]
+new_l3 = list()
+for i in range(len(l3)):
+    # if i == 0:
+    #     new_l3.append(l3[i])
+    if i % 2 == 0:
+        new_l3.append(l3[i])
+print("Element at even index:", new_l3)
 # 9. Break a list into chunks of size k. Example: [1,2,3,4,5], k=2 → [[1,2],[3,4],[5]]. 
 
 # 10. Interleave two lists. Example: [1,2,3] and ['a','b','c'] → [1,'a',2,'b',3,'c']. Explain how you handle different lengths. 

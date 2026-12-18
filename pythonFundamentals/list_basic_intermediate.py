@@ -11,7 +11,8 @@ for num in l1:
     if num % 2 == 0:
         l1_even.append(num)
 print("Even number list: ", l1_even)
-
+even = [n for n in l1 if n%2 == 0]
+print(even)
 # 3. Find the index of a given element without using index(). Return -1 if it is absent. 
 n = 3
 found = -1
@@ -26,17 +27,36 @@ if found:
 else:
     print("Value is absent: ", found)
 
-
-
-
-
-
 # 4. Replace every negative number with 0, without changing the list length. 
 
+l2 = [-1,2,-3,45,-45,5,6,7]
+l2_neg = []
+for n in l2:
+    if n < 0:
+        l2_neg.append(0)
+    else:
+        l2_neg.append(n)
+print(l2_neg)
 # 5. Split a list into values below a target and values greater than or equal to it. 
 
-# 6. Given a list of names, return only names whose length is greater than 5. 
+target = 5
+l3 = [1,2,3,4,5,6,7,8,9,10]
 
+below = []
+greater = []
+
+for n in l3:
+    if n < target:
+        below.append(n)
+    if n >= target:
+        greater.append(n)
+print("below: ", below)
+print("greater: ", greater)
+# 6. Given a list of names, return only names whose length is greater than 5. 
+names = ['rahul', 'karthik', 'govind', 'rithu']
+
+new_names = [name for name in names if len(name) > 5]
+print(new_names)
 # Level 2 — Medium: Practical list manipulation 
 
 # 7. Remove all occurrences of a given value from a list in-place. Do not use remove() in a loop. 

@@ -90,6 +90,21 @@ for i in range(len(l1)):
     interleave.append(s1[i])
 print(interleave)
 
+# for different length list
+l1 = [1, 2, 3, 4, 5]
+s1 = ['a', 'b', 'c']
+
+interleave = []
+
+for i in range(max(len(l1), len(s1))):
+    if i < len(l1):
+        interleave.append(l1[i])
+
+    if i < len(s1):
+        interleave.append(s1[i])
+
+print(interleave)
+
 # 11. Find the longest consecutive run of the same value. Example: [1,1,2,2,2,3] → value 2, length 3. 
 
 # 12. Return a list where each element is the product of all other elements. Do not use division. 

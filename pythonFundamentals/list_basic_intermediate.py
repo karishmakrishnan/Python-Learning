@@ -61,6 +61,11 @@ print(new_names)
 
 # 7. Remove all occurrences of a given value from a list in-place. Do not use remove() in a loop. 
 
+l3 = [1,3,4,2,3,4,4,5,6,7,8]
+n = 4
+
+l3 = [num for num in l3 if num != n]
+print(l3)
 # 8. Return the elements at even indexes in a new list. 
 
 # 9. Break a list into chunks of size k. Example: [1,2,3,4,5], k=2 → [[1,2],[3,4],[5]]. 

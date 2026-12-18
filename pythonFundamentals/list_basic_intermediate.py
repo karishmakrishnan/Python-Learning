@@ -76,6 +76,15 @@ for i in range(len(l3)):
         new_l3.append(l3[i])
 print("Element at even index:", new_l3)
 # 9. Break a list into chunks of size k. Example: [1,2,3,4,5], k=2 → [[1,2],[3,4],[5]]. 
+l3 = [1,2,3,4,5]
+chukz = []
+start = int()
+k = 2
+for i in range(len(l3)):
+    if k > len(l3) - 1:
+        break
+    chukz.append([l3[i:k]])
+    k = k+k
 
 # 10. Interleave two lists. Example: [1,2,3] and ['a','b','c'] → [1,'a',2,'b',3,'c']. Explain how you handle different lengths. 
 

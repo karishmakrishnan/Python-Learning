@@ -64,7 +64,29 @@ for i in range(1, len(l1)):
         missing.append(l1[i-1]+1)
 print("The missing from the list 1 to 10: ", missing)
 # Move all zeros to the end of a list without changing the order of other elements.
+l1 = [1,3,0,1,0,6,0,0,9,8,10]
+non_zero = []
+zero = []
+# method 1
+for num in l1:
+    if num == 0:
+        zero.append(num)
+    else:
+        non_zero.append(num)
+result = non_zero+zero
+# print(non_zero)
+print("List before moving 0:", l1)
+print("List after moving 0: ", result)
 # Find all pairs whose sum equals a given target.
+l1 = [1,2,3,5,6,7,8,10,4]
+target = 5
+pairs = []
+for i in range(len(l1)):
+    for j in range(i+1, len(l1)):
+        if l1[i] + l1[j] == target:
+            if ((l1[i],l1[j])) not in pairs and ((l1[j],l1[i])):
+                pairs.append((l1[i], l1[j]))
+print("Pairs: ", pairs)
 # Rotate a list to the right by K positions.
 # Find the intersection of two lists without duplicates.
 # Find the third-largest distinct element.

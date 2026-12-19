@@ -1,0 +1,30 @@
+# Reverse a list without using reverse() or slicing.
+l1 = [1,4,1,5,6,7,1,3,4]
+reverse = []
+for i in range(len(l1) -1, -1, -1):
+    reverse.append(l1[i])
+print(reverse)
+# Find the second-largest element in a list.
+second = l1[0]
+first = l1[0]
+for num in l1:
+    if num > second and num < first:
+        second = num
+    if num > second and num > first:
+        second = first
+        first = num
+        # second = first
+print(f"Seconf largest = {second} and first largest= {first}")
+# Remove duplicates from a list while maintaining insertion order.
+# Count the frequency of each element.
+# Find the sum of all even numbers in a list.
+# Separate even and odd numbers into two lists.
+# Find common elements between two lists.
+# Find the missing number in a list containing numbers from 1 to N.
+# Move all zeros to the end of a list without changing the order of other elements.
+# Find all pairs whose sum equals a given target.
+# Rotate a list to the right by K positions.
+# Find the intersection of two lists without duplicates.
+# Find the third-largest distinct element.
+# Merge two sorted lists without using sort().
+# # Find the longest consecutive sequence in a list.

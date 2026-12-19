@@ -16,7 +16,22 @@ for num in l1:
         # second = first
 print(f"Seconf largest = {second} and first largest= {first}")
 # Remove duplicates from a list while maintaining insertion order.
+l1 = [1,4,1,5,6,7,1,3,4]
+dedup = []
+for num in l1:
+    if num not in dedup:
+        dedup.append(num)
+print("Duplicated list: ", l1)
+print("deduplicated list: ",dedup)
 # Count the frequency of each element.
+frequncy = {}
+for num in l1:
+    if num not in frequncy:
+        frequncy[num] = 0
+    if num in frequncy:
+        frequncy[num] += 1
+print("Frequncy of each element: ", frequncy)
+
 # Find the sum of all even numbers in a list.
 # Separate even and odd numbers into two lists.
 # Find common elements between two lists.

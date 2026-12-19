@@ -117,3 +117,19 @@ for num in l1:
 print(f"Seconf largest = {second} and first largest= {first} and third is {third}")
 # Merge two sorted lists without using sort().
 # # Find the longest consecutive sequence in a list.
+l1 = [1,1,2,2,2,3]
+current = [l1[0]]
+longest  = []
+
+for i in range(1, len(l1)):
+    if l1[i] == l1[i -1]:
+        current.append(l1[i])
+        # print(current)
+    else:
+        if len(current) > len(longest):
+            # print(current)
+            longest = current.copy()
+            # current.clear()
+    # current = []
+            current= [l1[i]]
+print("Longest consicutive sequnece: ", longest)

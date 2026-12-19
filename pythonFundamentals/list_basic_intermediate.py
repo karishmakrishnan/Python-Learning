@@ -125,3 +125,14 @@ print(f"The longest consecutive number is : {val} and its length is {large}")
 # 12. Return a list where each element is the product of all other elements. Do not use division. 
 
 l1 =[ 1,2,3,4,5]
+product = []
+p = 1
+for i  in range(len(l1)):
+    for j in range(len(l1)):
+        if  i == j:
+            continue
+        else:
+            p *= l1[j]
+    product.append(p)
+    p = 1
+print("Product of all elements: ", product)

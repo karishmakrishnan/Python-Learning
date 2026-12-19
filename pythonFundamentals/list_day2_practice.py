@@ -31,8 +31,13 @@ for num in l1:
     if num in frequncy:
         frequncy[num] += 1
 print("Frequncy of each element: ", frequncy)
-
 # Find the sum of all even numbers in a list.
+l1 = [1,4,1,5,6,7,1,3,4]
+sum  = 0
+for num in l1:
+    if num%2 ==  0:
+        sum += num
+print("sum of all even numbers:", sum)
 # Separate even and odd numbers into two lists.
 # Find common elements between two lists.
 # Find the missing number in a list containing numbers from 1 to N.

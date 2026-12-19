@@ -106,18 +106,22 @@ for i in range(max(len(l1), len(s1))):
 print(interleave)
 
 # 11. Find the longest consecutive run of the same value. Example: [1,1,2,2,2,3] → value 2, length 3. 
+val = 0
+l1 = [1,1,2,2,2,3]
+count = 1
+large = 0
 
+for i in range(1,len(l1),1):
+    if l1[i] == l1[i-1]:
+        count += 1
+        # print("count=",count)
+    if l1[i] != l1[i-1]:
+        if count > large:
+            large = count
+            count = 1
+            val = l1[i-1]
+            # print(large)
+print(f"The longest consecutive number is : {val} and its length is {large}")
 # 12. Return a list where each element is the product of all other elements. Do not use division. 
 
 l1 =[ 1,2,3,4,5]
-is_multiple = True
-for i in range(len(l1)):
-    k = i+1
-    for k in range(len(l1)):
-        if l1[k]%l1[i] != 0:
-            is_multiple = False
-            break
-if is_multiple:
-    print("list where each element is the product of all other elements")
-else:
-    print("Its not multiple")

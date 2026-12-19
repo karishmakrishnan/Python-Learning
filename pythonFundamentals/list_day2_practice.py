@@ -57,6 +57,12 @@ for num in l1:
         common.append(num)
 print("ommon elements between two lists: ", common)
 # Find the missing number in a list containing numbers from 1 to N.
+l1 = [1,2,3,5,6,7,8,10]
+missing = []
+for i in range(1, len(l1)):
+    if l1[i] - l1[i-1] != 1:
+        missing.append(l1[i-1]+1)
+print("The missing from the list 1 to 10: ", missing)
 # Move all zeros to the end of a list without changing the order of other elements.
 # Find all pairs whose sum equals a given target.
 # Rotate a list to the right by K positions.

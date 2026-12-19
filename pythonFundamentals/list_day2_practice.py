@@ -102,5 +102,18 @@ for num in l1:
         intersection.append(num)
 print(f"Intersection of {l1} and {l2} is : {intersection}")
 # Find the third-largest distinct element.
+second = 0
+first = 0
+third = 0
+for num in l1:
+    if num > second and num < first:
+        third = second
+        second = num    
+    if num > second and num > first:
+        third  = second
+        second = first
+        first = num
+        # second = first
+print(f"Seconf largest = {second} and first largest= {first} and third is {third}")
 # Merge two sorted lists without using sort().
 # # Find the longest consecutive sequence in a list.

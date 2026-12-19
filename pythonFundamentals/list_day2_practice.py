@@ -39,7 +39,23 @@ for num in l1:
         sum += num
 print("sum of all even numbers:", sum)
 # Separate even and odd numbers into two lists.
+even = []
+odd = []
+for num in l1:
+    if num%2 == 0:
+        even.append(num)
+    else:
+        odd.append(num)
+print("Even list :", even)
+print("Odd List: ", odd)
 # Find common elements between two lists.
+l1 = [1,2,3,4,5]
+l2 = [1,3,6,7,8,9,2]
+common = []
+for num in l1:
+    if num in l2 and num not in common:
+        common.append(num)
+print("ommon elements between two lists: ", common)
 # Find the missing number in a list containing numbers from 1 to N.
 # Move all zeros to the end of a list without changing the order of other elements.
 # Find all pairs whose sum equals a given target.

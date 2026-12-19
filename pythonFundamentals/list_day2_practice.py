@@ -94,6 +94,13 @@ rotated = l1[k-1: ] + l1[ : k]
 print(f"List before rotation {l1} ")
 print(f"List after rotation: {rotated}")
 # Find the intersection of two lists without duplicates.
+l1 = [1,3,0,1,0,6,0,0,9,8,10]
+l2 = [1,2,3,5,6,7,8,10,4]
+intersection = []
+for num in l1:
+    if num in l2 and num not in intersection:
+        intersection.append(num)
+print(f"Intersection of {l1} and {l2} is : {intersection}")
 # Find the third-largest distinct element.
 # Merge two sorted lists without using sort().
 # # Find the longest consecutive sequence in a list.

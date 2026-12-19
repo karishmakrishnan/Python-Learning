@@ -88,6 +88,11 @@ for i in range(len(l1)):
                 pairs.append((l1[i], l1[j]))
 print("Pairs: ", pairs)
 # Rotate a list to the right by K positions.
+l1 = [1,2,3,5,6,7,8,10,4]
+k = 3 
+rotated = l1[k-1: ] + l1[ : k]
+print(f"List before rotation {l1} ")
+print(f"List after rotation: {rotated}")
 # Find the intersection of two lists without duplicates.
 # Find the third-largest distinct element.
 # Merge two sorted lists without using sort().

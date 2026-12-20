@@ -51,3 +51,20 @@ while right < len(nums):
         left += 1
     right += 1
 print("The list after moving zero:", nums)
+
+# remove duplicate using one direction 2 pointer
+# nums = [1, 1, 2, 2, 2, 3, 4, 4, 5, 5]
+nums = [1,2,3,4,5]
+left = 0
+right = 0
+
+while right < len(nums):
+    if nums[left] != nums[right]:
+        left += 1
+        nums[left] = nums[right]
+        
+    right += 1
+# print(left)
+nums = nums[:left+1]
+print(nums)
+    

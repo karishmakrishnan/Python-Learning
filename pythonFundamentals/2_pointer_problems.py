@@ -33,8 +33,21 @@ while left < right:
     elif sum < target:
         left += 1
     else:
-        if ((nums[left], nums[right])) not in pair and ((nums[right], nums[left])):
+        if ((nums[left], nums[right])) not in pair and ((nums[right], nums[left])) not in pair:
             pair.append((nums[left], nums[right]))
         left += 1
         right -= 1
 print("Unique pair with target sum = ", pair)
+
+# moving zero's using 2 pointer
+nums = [0, 4, 0, 2, 0, 7, 3, 0, 9]
+left = 0
+right = 0
+
+while right < len(nums):
+    
+    if nums[right] !=  0:
+        nums[left], nums[right] = nums[right], nums[left]
+        left += 1
+    right += 1
+print("The list after moving zero:", nums)

@@ -24,3 +24,52 @@ while right < len(nums):
     right += 1
 max_avg = max_avg/4
 print(f"The maximum avg of {k} consicutive element is {max_avg}")
+# variable length sliding window
+nums = [2, 1, 5, 2, 3, 2]
+target = 7
+
+left = 0
+right = 0
+window_sum = 0
+min_length = float('inf')
+
+while right < len(nums) and left < len(nums):
+    # window_sum += nums[right]
+    if window_sum >= target:
+        min_length = min(min_length, right - left +1)
+        # print(left, right)
+    while window_sum >= target and left < len(nums):
+        window_sum -= nums[left]
+        left += 1
+    while window_sum <= target and right < len(nums):
+        window_sum += nums[right]
+        right += 1
+    
+
+print(f"The minimum length of sum {target} is {min_length}")
+# correct solution
+nums = [2, 1, 5, 2, 3, 2]
+target = 7
+
+left = 0
+right = 0
+window_sum = 0
+min_length = float('inf')
+
+while right < len(nums):
+
+    window_sum += nums[right]
+
+    while window_sum >= target:
+
+        min_length = min(min_length, right - left + 1)
+
+        window_sum -= nums[left]
+        left += 1
+
+    right += 1
+
+if min_length == float('inf'):
+    print("No valid subarray found")
+else:
+    print(f"The minimum length for target {target} is {min_length}")

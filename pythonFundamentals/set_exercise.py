@@ -33,16 +33,25 @@ for num in s1: #1 2
         result.add(num)
 print(result) ##--O(n^2)
 # Find the difference between two sets.
-s1 = {1,2,3,4,5} # {1,2,3,4,5,6,8}
-s2 = {8,2,4,6,2} # {1,3,5}
+s1 = {1,2,3,4,5,5} # {1,2,3,4,5,6,8}
+s2 = {1,8,2,4,6,2} # {1,3,5}
 result  =  set()
 for num in s1:
     if num not in s2:
         result.add(num)
 print(result)
-
 # Find the symmetric difference.
-# Check whether one set is a subset of another.
+#{1,3,5,8,6}
+result  =  set()
+for num in s1:  #O(n)
+    if num not in s2:
+        result.add(num)
+for num in s2: # O(n)
+    if num not in s1:
+        result.add(num)
+print(result)
+# Check whether one set is a subset of another. {1,2,4} {9},
+# {2},{4},{1,2},{1,4},   {2,4}
 # Check whether two sets are disjoint.
 # Remove all elements from one set that also exist in another.
 # Find the unique vowels present in a string.

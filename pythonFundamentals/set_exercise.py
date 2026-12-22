@@ -35,7 +35,11 @@ print(result) ##--O(n^2)
 # Find the difference between two sets.
 s1 = {1,2,3,4,5} # {1,2,3,4,5,6,8}
 s2 = {8,2,4,6,2} # {1,3,5}
-result  =  
+result  =  set()
+for num in s1:
+    if num not in s2:
+        result.add(num)
+print(result)
 
 # Find the symmetric difference.
 # Check whether one set is a subset of another.

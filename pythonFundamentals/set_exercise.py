@@ -1,0 +1,29 @@
+set1 = {1,"3", 8, 8}
+print(set1)
+print(type(set1))
+
+list1 = [] #orderd
+set1 = {} # diction
+s1 = set()
+
+# &--intersection, |--union, - difference, ^ --> semetric difference
+
+# Find the union of two sets without using union().
+s1 = {1,2,3,4,5} # {1,2,3,4,5,6,8}
+s2 = {8,2,4,6,2}
+result = set()
+
+for num in s1,s2:
+    # if num in s2 or num not in result:
+    #     result.add([num])
+    # elif num in s1 or num not in result:
+    #     result.add([num])
+    print(num)
+print(result)
+# Find their intersection without using intersection().
+# Find the difference between two sets.
+# Find the symmetric difference.
+# Check whether one set is a subset of another.
+# Check whether two sets are disjoint.
+# Remove all elements from one set that also exist in another.
+# Find the unique vowels present in a string.

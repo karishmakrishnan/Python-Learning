@@ -51,7 +51,28 @@ for num in s2: # O(n)
         result.add(num)
 print(result)
 # Check whether one set is a subset of another. {1,2,4} {9},
+
 # {2},{4},{1,2},{1,4},   {2,4}
 # Check whether two sets are disjoint.
+source_ids = {101, 102, 103}
+target_ids = {104, 103, 106}
+ 
+print(source_ids.isdisjoint(target_ids))
+is_disj = True
+for num in source_ids:
+    if num in target_ids:
+        is_disj = False
+        break
+print("Is disjoint: ", is_disj)
 # Remove all elements from one set that also exist in another.
+
 # Find the unique vowels present in a string.
+
+str1 = "Data Engineering" # a e i o u
+
+s1 = set()
+
+for letter in str1:
+    if letter in ['a', 'e','i', 'o','u']:
+        s1.add(letter)
+print(s1)

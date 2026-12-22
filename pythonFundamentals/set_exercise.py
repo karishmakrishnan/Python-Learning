@@ -51,7 +51,18 @@ for num in s2: # O(n)
         result.add(num)
 print(result)
 # Check whether one set is a subset of another. {1,2,4} {9},
-
+set1 = {1,2,3,4}
+set2 = {2,3,5}
+is_subset = True
+for num in set2:
+    if num not in set1:
+        is_subset = False
+        break
+if is_subset:
+    print(f"The set {set2} is subset of {set1}")
+else:
+    print("The sets are not subset!!")
+    
 # {2},{4},{1,2},{1,4},   {2,4}
 # Check whether two sets are disjoint.
 source_ids = {101, 102, 103}

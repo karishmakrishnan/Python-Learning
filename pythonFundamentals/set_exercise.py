@@ -12,14 +12,20 @@ s1 = set()
 s1 = {1,2,3,4,5} # {1,2,3,4,5,6,8}
 s2 = {8,2,4,6,2}
 result = set()
+for num in s1: #1 2
+    for n in s2: #
+        if num not in result or n not in result:
+            result.add(num)
+            result.add(n)
+print(result) ##--O(n^2)
 
-for num in s1,s2:
-    # if num in s2 or num not in result:
-    #     result.add([num])
-    # elif num in s1 or num not in result:
-    #     result.add([num])
-    print(num)
-print(result)
+# for num in s1:
+#     # if num in s2 or num not in result:
+#     #     result.add([num])
+#     # elif num in s1 or num not in result:
+#     #     result.add([num])
+#     print(num)
+# print(result)
 # Find their intersection without using intersection().
 # Find the difference between two sets.
 # Find the symmetric difference.

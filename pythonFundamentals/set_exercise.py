@@ -76,7 +76,13 @@ for num in source_ids:
         break
 print("Is disjoint: ", is_disj)
 # Remove all elements from one set that also exist in another.
-
+source_ids = {101, 102, 103}
+target_ids = {104, 103, 106}
+result = set()
+for num in source_ids:
+    if num not in target_ids:
+        result.add(num)
+print("Source after removing the ID in target: ", result)
 # Find the unique vowels present in a string.
 
 str1 = "Data Engineering" # a e i o u

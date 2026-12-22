@@ -69,10 +69,10 @@ print("Is disjoint: ", is_disj)
 # Find the unique vowels present in a string.
 
 str1 = "Data Engineering" # a e i o u
-
+# vowel = ['a','e','i', 'o','u']
 s1 = set()
 
 for letter in str1:
-    if letter in ['a', 'e','i', 'o','u']:
+    if letter in ['a','e','i', 'o','u']: # letter == 'a'
         s1.add(letter)
 print(s1)

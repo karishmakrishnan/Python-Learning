@@ -61,8 +61,48 @@ for num in l2:
 
 if set1_unique == set2_unique:
     print("The two lists contain the same unique elements", set1_unique, set2_unique)
+else: 
+    print("Doesn't satisfy the condition")
 
 # Find unique pairs whose sum equals a target.
+
+nums = [1, 2, 3, 4, 5, 6, 2, 4]
+target = 6
+
+seen = set()
+pairs = set()
+
+for num in nums:
+    compliment = target - num
+    if compliment in seen and ((compliment, num)) not in pairs:
+        pairs.add((num, compliment))
+    seen.add(num)
+print("Unique pairs whose sum equals a target", pairs)
+nums = [1, 2, 3, 4, 5, 6, 2, 4]
+target = 6
+
+seen = set()
+pairs = set()
+
+for num in nums:
+    compliment = target - num
+
+    if compliment in seen:
+        pair = (min(num, compliment), max(num, compliment))
+        pairs.add(pair)
+
+    seen.add(num)
+
+print("Unique pairs:", pairs)
 # Find the longest sequence of consecutive integers using a set.
+nums = [100, 4, 200, 1, 3, 2]
+
+num_set = set(nums)
+
+consecutive = set()
+for num in num_set:
+    if num+1 in num_set or num -1 in num_set:
+        consecutive.add(num)
+print("Consecutive elements:", consecutive)
 # Find all elements appearing in at least two of three sets.
 

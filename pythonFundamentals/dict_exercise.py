@@ -62,3 +62,15 @@ if 'salary' in employee.keys():
 # Task: Use a for loop to print every key and value.
 student = {"name": "Ravi", "age": 24, "course": "SQL"}
 print(student.items())
+
+text = "programming"
+char_count = {}
+
+for s in text:
+
+    if s not in char_count:
+        char_count[s] = 1
+    elif s in char_count:
+        char_count[s] += 1
+
+print(char_count)

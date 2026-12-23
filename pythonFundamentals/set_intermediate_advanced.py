@@ -35,9 +35,19 @@ common = set()
 for num in s1:
     if num in s2 and num  in s3:
         common.add(num)
+
 print("Find elements common to three sets: ", common)
 # Find missing integers within a given range.
+nums = {1, 2, 4, 6, 8}
 
+start = 1
+end = 10
+
+missing = set()
+for num in range(start,end+1):
+    if num not in nums:
+        missing.add(num)
+print("Find missing integers within a given range", missing)
 # Check whether two lists contain the same unique elements.
 # Find unique pairs whose sum equals a target.
 # Find the longest sequence of consecutive integers using a set.

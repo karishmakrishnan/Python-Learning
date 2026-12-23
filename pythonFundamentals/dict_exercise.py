@@ -39,3 +39,26 @@ employee.update(
     }
 )
 print(employee)
+
+employee.pop("year")
+print(employee)
+
+# 4. Update a Dictionary
+# Task: Update the price to 50000.
+employee["salary"] = 770000
+product = {"name": "Laptop", "price": 45000}
+
+# 5. Remove a Key
+# Task: Remove the "city" key.
+student = {"name": "Raj", "age": 23, "city": "Mumbai"}
+student.pop("city")
+# 6. Check Whether a Key Exists
+# Task: Check whether "salary" exists.
+if 'salary' in employee.keys():
+    print("Key is present")
+# employee = {"name": "Sam", "salary": 60000}
+# Expected output: Salary key exists
+# 7. Print All Keys and Values
+# Task: Use a for loop to print every key and value.
+student = {"name": "Ravi", "age": 24, "course": "SQL"}
+print(student.items())

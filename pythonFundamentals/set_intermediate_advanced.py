@@ -28,7 +28,22 @@ for num in s3:
 print("Find elements appearing in exactly one of three sets: ", difference)
 
 # Find elements common to three sets.
+s1 = {1, 2, 3, 4}
+s2 = {3, 4, 5, 6}
+s3 = {4, 6, 7, 8}
+common = set()
+for num in s1:
+    if num in s2 and num  in s3:
+        common.add(num)
+for num in s2:
+    if num in s1 and num in s3:
+        common.add(num)
+for num in s3:
+    if num in s2 and num in s1:
+        common.add(num)
+print("Find elements common to three sets: ", common)
 # Find missing integers within a given range.
+
 # Check whether two lists contain the same unique elements.
 # Find unique pairs whose sum equals a target.
 # Find the longest sequence of consecutive integers using a set.

@@ -49,6 +49,19 @@ for num in range(start,end+1):
         missing.add(num)
 print("Find missing integers within a given range", missing)
 # Check whether two lists contain the same unique elements.
+l1 = [1, 2, 2, 3, 4]
+l2 = [4, 3, 2, 1, 1]
+set1_unique = set()
+set2_unique = set()
+
+for num in l1:
+    set1_unique.add(num)
+for num in l2:
+    set2_unique.add(num)
+
+if set1_unique == set2_unique:
+    print("The two lists contain the same unique elements", set1_unique, set2_unique)
+
 # Find unique pairs whose sum equals a target.
 # Find the longest sequence of consecutive integers using a set.
 # Find all elements appearing in at least two of three sets.

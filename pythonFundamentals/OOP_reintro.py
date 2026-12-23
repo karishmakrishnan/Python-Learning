@@ -57,3 +57,33 @@ db1 = Database("FinanceDB", 500)
 db1.update_size(-100)
 
 db1.display_size()
+
+
+
+# inheritance
+# if one class wante to use another class methods and attributes, then using inheritance we can do that
+# parent class and child class will be generated as per this
+class SQL_Server:
+    def __init__(self, server_name):
+        self.server_name = server_name
+
+    def display(self):
+        print("Server name is : ", self.server_name)
+
+class Database(SQL_Server):
+    def __init__(self, server_name, database_name):
+        super().__init__(server_name)
+        self.database_name = database_name
+
+    def db_details(self):
+        print("The Database name: ", self.database_name)
+
+
+db_new = Database("sql-cus-prod","HRDatabase")
+
+db_new.display() #print the server name using the methos in SQL_server class
+db_new.db_details()
+db_new.server_name = "sql-eus-prd"
+db_new.display()
+
+

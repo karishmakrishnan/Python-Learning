@@ -74,3 +74,20 @@ for s in text:
         char_count[s] += 1
 
 print(char_count)
+
+# 9. Count Word Frequency
+# Task: Count occurrences of each word.
+sentence = "python sql python azure sql python"
+# Expected output: {'python': 3, 'sql': 2, 'azure': 1}
+
+text_list = sentence.split()
+print(text_list)
+
+word_count =  {}
+
+for w in text_list:
+    if w not in word_count:
+        word_count[w] = 1
+    elif w in word_count:
+        word_count[w] += 1
+print(word_count)

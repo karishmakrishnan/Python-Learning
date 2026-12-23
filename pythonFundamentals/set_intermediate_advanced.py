@@ -35,12 +35,6 @@ common = set()
 for num in s1:
     if num in s2 and num  in s3:
         common.add(num)
-for num in s2:
-    if num in s1 and num in s3:
-        common.add(num)
-for num in s3:
-    if num in s2 and num in s1:
-        common.add(num)
 print("Find elements common to three sets: ", common)
 # Find missing integers within a given range.
 

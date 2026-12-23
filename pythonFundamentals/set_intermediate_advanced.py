@@ -11,7 +11,21 @@ for num in l1:
 print(f"The duplicate element in list: {l1} are {duplicate}")
 
 # Find elements appearing in exactly one of three sets.
+s1 = {1, 2, 3, 4}
+s2 = {3, 4, 5, 6}
+s3 = {4, 6, 7, 8}
+difference = set()
 
+for num in s1:
+    if num not in s2 and num not in s3:
+        difference.add(num)
+for num in s2:
+    if num not in s1 and num not in s3:
+        difference.add(num)
+for num in s3:
+    if num not in s2 and num not in s1:
+        difference.add(num)
+print("Find elements appearing in exactly one of three sets: ", difference)
 
 # Find elements common to three sets.
 # Find missing integers within a given range.

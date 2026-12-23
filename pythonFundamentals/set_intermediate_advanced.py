@@ -106,3 +106,64 @@ for num in num_set:
 print("Consecutive elements:", consecutive)
 # Find all elements appearing in at least two of three sets.
 
+# Find all unique triplets whose sum equals zero.
+nums = [-1, 0, 1, 2, -1, -4] # --> [-4,-1,-1,0,2,1]
+i = 0
+left = 1
+right = len(nums) -1
+
+nums.sort()
+triplet = set()
+
+while left < right and i < len(nums) -1:
+    sum = nums[i] + nums[left] + nums[right]
+    if sum < 0:
+        left += 1
+    elif sum > 0:
+        right -= 1
+    else:
+        pair = (nums[i], min(nums[right],nums[left]), max(nums[right], nums[left]))
+        triplet.add(pair)
+    print(right)
+    i += 1
+
+print(triplet)
+
+nums = [-1, 0, 1, 2, -1, -4]
+
+nums.sort()
+
+triplet = set()
+
+for i in range(len(nums) - 2):
+
+    left = i + 1
+    right = len(nums) - 1
+
+    while left < right:
+
+        total = nums[i] + nums[left] + nums[right]
+
+        if total < 0:
+            left += 1
+
+        elif total > 0:
+            right -= 1
+
+        else:
+            pair = (nums[i], nums[left], nums[right])
+            triplet.add(pair)
+
+            left += 1
+            right -= 1
+
+print(triplet)
+
+# Find the length of the longest consecutive sequence in O(n) average time.
+# Given multiple datasets, identify records present in one dataset but missing from another.
+# Identify duplicate transaction IDs across multiple batches.
+# Find customers who purchased products from every required category.
+# Find employees assigned to multiple projects.
+# Find all unique combinations of elements that sum to a target.
+# Identify missing and unexpected IDs when comparing source and target datasets.
+# Implement a deduplication process for incoming records using a set of composite keys.

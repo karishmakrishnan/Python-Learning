@@ -74,6 +74,7 @@ class Database(SQL_Server):
     def __init__(self, server_name, database_name):
         super().__init__(server_name)
         self.database_name = database_name
+        self.name = server_name
 
     def db_details(self):
         print("The Database name: ", self.database_name)
@@ -83,7 +84,23 @@ db_new = Database("sql-cus-prod","HRDatabase")
 
 db_new.display() #print the server name using the methos in SQL_server class
 db_new.db_details()
-db_new.server_name = "sql-eus-prd"
-db_new.display()
+db_new.name = "sql-eus-prd"
+# db_new.display()
+print(db_new.server_name)
 
+# Lesson 7: Method Overriding
+
+class SQLs:
+    def __init__(self):
+        pass
+    def backup(self): # method name is same as 
+        print("Server backup started")
+class Dbs(SQLs):
+    def __init__(self):
+        pass
+    def backup(self): # The child's implementation overrides the inherited parent method.
+        print("Database backup started")
+
+db1 = Dbs()
+db1.backup()
 

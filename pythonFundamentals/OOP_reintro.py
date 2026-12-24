@@ -168,6 +168,7 @@ class AzureSQL(Database):
     def connect(self):
         print("Connecting to Azure SQL")
 
+#
 
 db1 = SQLServer()
 db2 = AzureSQL()
@@ -175,3 +176,17 @@ db2 = AzureSQL()
 db1.connect()
 db2.connect()
 db = Database()
+
+
+# instance variable and class variable
+class Database:
+    server = "SQLServer01"
+
+db1 = Database()
+db2 = Database()
+
+db1.server = "AzureSQL01"
+
+print(db1.server)
+print(db2.server)
+print(Database.server)

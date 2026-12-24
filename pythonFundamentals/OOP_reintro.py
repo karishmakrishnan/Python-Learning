@@ -211,3 +211,18 @@ Database.change_server("AzureSQL01")
 
 print(db1.server)
 print(db2.server)
+
+# static methods
+class Database:
+
+    @staticmethod
+    def validate_size(size):
+
+        if size >= 0:
+            return True
+        else:
+            return False
+
+
+print(Database.validate_size(100))
+print(Database.validate_size(-50))

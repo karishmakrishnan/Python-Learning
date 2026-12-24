@@ -104,3 +104,14 @@ class Dbs(SQLs):
 db1 = Dbs()
 db1.backup()
 
+# using super to access the parent method 
+
+class Databases(SQLs):
+    def __init__(self):
+        pass
+    def backup(self):
+        super().backup()
+        print("The database backup from my chils class")
+
+db3 = Databases()
+db3.backup()

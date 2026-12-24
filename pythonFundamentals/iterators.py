@@ -40,7 +40,7 @@ print(next(gen))
 print(next(gen))
 print(next(gen))
 print(next(gen))
-print(next(gen))
+# print(next(gen))
 
 # Generator with for loop
 def generate_numbers():
@@ -82,3 +82,14 @@ print("Second loop")
 
 for num in gen:
     print(num)
+
+
+#  practical scenario
+def customer_ids():
+
+    for customer_id in range(1001, 1006):
+        yield customer_id
+
+
+for customer in customer_ids():
+    print("Processing customer:", customer)

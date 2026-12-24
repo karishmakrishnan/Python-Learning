@@ -53,3 +53,32 @@ gen = generate_numbers()
 
 for num in gen:
     print(num)  # call the next() internally
+
+# generator with while loop
+def generate_numbers():
+
+    num = 1
+
+    while num <= 5:
+        yield num
+        num += 1
+
+
+for value in generate_numbers():
+    print(value)
+
+def generate_numbers():
+    yield 10
+    yield 20
+    yield 30
+
+
+gen = generate_numbers()
+
+for num in gen:
+    print(num)
+
+print("Second loop")
+
+for num in gen:
+    print(num)

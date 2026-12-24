@@ -136,3 +136,42 @@ db2 = AzureSQL()
 
 db1.connect()
 db2.connect()
+
+databases = [SQLServer(), AzureSQL()]
+
+for db in databases:
+    db.connect()
+
+# abstraction
+#Abstraction means exposing essential functionality while hiding unnecessary implementation details.
+print("-----------------Abstraction---------------")
+from abc import ABC, abstractmethod
+
+
+class Database(ABC): # abstract base class
+
+    @abstractmethod # this define the cincreet subclasses should inherit this class
+    def connect(self):
+        # pass
+        print("Abstract Method")
+
+
+class SQLServer(Database):
+
+    def connect(self):
+        print("Connecting to SQL Server")
+        # pass
+
+
+class AzureSQL(Database):
+
+    def connect(self):
+        print("Connecting to Azure SQL")
+
+
+db1 = SQLServer()
+db2 = AzureSQL()
+
+db1.connect()
+db2.connect()
+db = Database()

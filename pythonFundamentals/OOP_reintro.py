@@ -190,3 +190,24 @@ db1.server = "AzureSQL01"
 print(db1.server)
 print(db2.server)
 print(Database.server)
+
+# class methods
+class Database:
+
+    server = "SQLServer01"
+
+    @classmethod
+    def change_server(cls, new_server):
+        cls.server = new_server
+
+
+db1 = Database()
+db2 = Database()
+
+print(db1.server)
+print(db2.server)
+
+Database.change_server("AzureSQL01")
+
+print(db1.server)
+print(db2.server)

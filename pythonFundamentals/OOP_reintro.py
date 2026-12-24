@@ -115,3 +115,24 @@ class Databases(SQLs):
 
 db3 = Databases()
 db3.backup()
+
+# polymorphism
+# Polymorphism means one interface, multiple forms of behavior.
+
+class SQLServer:
+
+    def connect(self):
+        print("Connecting to SQL Server")
+
+
+class AzureSQL:
+
+    def connect(self):
+        print("Connecting to Azure SQL")
+
+
+db1 = SQLServer()
+db2 = AzureSQL()
+
+db1.connect()
+db2.connect()

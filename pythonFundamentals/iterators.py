@@ -41,3 +41,15 @@ print(next(gen))
 print(next(gen))
 print(next(gen))
 print(next(gen))
+
+# Generator with for loop
+def generate_numbers():
+    yield 10
+    yield 20
+    yield 30
+
+
+gen = generate_numbers()
+
+for num in gen:
+    print(num)  # call the next() internally

@@ -175,7 +175,7 @@ db2 = AzureSQL()
 
 db1.connect()
 db2.connect()
-db = Database()
+# db = Database()
 
 
 # instance variable and class variable
@@ -211,6 +211,7 @@ Database.change_server("AzureSQL01")
 
 print(db1.server)
 print(db2.server)
+print(db1)
 
 # static methods
 class Database:
@@ -226,3 +227,23 @@ class Database:
 
 print(Database.validate_size(100))
 print(Database.validate_size(-50))
+
+# What are Magic Methods?
+
+# Magic methods are special methods in Python whose names begin and end with double underscores.
+
+# They're also called dunder methods.
+
+class Employee:
+
+    def __init__(self, name, salary):
+        self.name = name
+        self.salary = salary
+
+    def __str__(self):
+        return f"Employee: {self.name}, Salary: {self.salary}"
+
+
+emp1 = Employee("Karishma", 50000)
+
+print(emp1)

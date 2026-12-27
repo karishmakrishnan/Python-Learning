@@ -7,20 +7,22 @@
 # 3
 s = "abcabcbbdbcfrg"
 right = 0
-
+left = 0
 sub_str = ''
 
 max_len = 0
 
 while right < len(s):
-
+    while s[right] in sub_str and left < right:
+        # print(right)
+        # left += 1
+        sub_str = sub_str[1:]
+        print(sub_str)
     if s[right] not in sub_str:
         sub_str += s[right]
         right += 1
         if len(sub_str) > max_len:
             max_len = len(sub_str)
-    elif s[right] in sub_str:
-        sub_str = ""
-        sub_str += s[right]
-        right += 1
+    # print(sub_str)
+
 print("The max length of sub string: ", max_len)

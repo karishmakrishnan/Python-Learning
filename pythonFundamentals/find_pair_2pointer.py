@@ -17,9 +17,9 @@ while left < right:
 
     if nums[left] + nums[right] < target:
         left += 1
-    if nums[left] + nums[right] > target:
+    elif nums[left] + nums[right] > target:
         right -= 1
-    elif nums[left] + nums[right] == target:
+    else:
         pair  = ((left, right))
         result.append(pair) 
         left += 1

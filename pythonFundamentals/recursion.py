@@ -18,7 +18,7 @@ def flatten_json(data,parent_key=""):
         if isinstance(val, dict):
             flat.update(flatten_json(val, new_key))
         else:
-            flat[key] = val
+            flat[new_key] = val
     return flat
 
 employee = {

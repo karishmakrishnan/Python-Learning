@@ -30,3 +30,30 @@ if result:
         print(pair)
 else:
     print("No Pair Found")
+
+# function implementation
+def two_sum(nums, target):
+
+    left = 0
+    right = len(nums) - 1
+
+    while left < right:
+
+        total = nums[left] + nums[right]
+
+        if total < target:
+            left += 1
+
+        elif total > target:
+            right -= 1
+
+        else:
+            return (left, right)
+
+    return None
+
+
+nums = [1, 2, 4, 6, 8, 9]
+target = 10
+
+print(two_sum(nums, target))

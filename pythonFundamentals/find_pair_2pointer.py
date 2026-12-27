@@ -19,8 +19,14 @@ while left < right:
         left += 1
     if nums[left] + nums[right] > target:
         right -= 1
-    else:
+    elif nums[left] + nums[right] == target:
         pair  = ((left, right))
         result.append(pair) 
+        left += 1
+        right -= 1
 
-print("result: ", result)
+if result:
+    for pair in result:
+        print(pair)
+else:
+    print("No Pair Found")

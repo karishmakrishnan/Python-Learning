@@ -5,7 +5,7 @@
 # s = "abcabcbb"
 # Expected result / success criteria
 # 3
-s = "abcabcbbdbcfrfg"
+s = "abcabcbbdbcfrg"
 right = 0
 
 sub_str = ''

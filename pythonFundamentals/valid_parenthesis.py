@@ -13,14 +13,18 @@
 # open_barcket = ['[','{','(']
 # closed_bracket = [']','}',')']
 
-stack = []
+
 def bracket_check(s):
+    stack = []
     open_barcket = ['[','{','(']
     closed_bracket = [']','}',')']
     is_valid = True
     for char in s:
         if char in open_barcket:
             stack.append(char)
+        elif not stack and char in closed_bracket:
+            is_valid = False
+            return is_valid
         elif stack and char in closed_bracket:
             if char == ')' and stack[-1] == '(' or char == ']' and stack[-1] == '[' or char == '}' and stack[-1] == '{':
                 stack.pop()

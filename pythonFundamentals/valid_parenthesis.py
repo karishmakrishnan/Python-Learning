@@ -27,7 +27,7 @@ def bracket_check(s):
 
     if stack:
         print("Not valid parenthesis")
-        # is_valid = False
+        is_valid = False
         return is_valid 
     else:
         print("Valid parenthesis")

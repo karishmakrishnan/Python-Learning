@@ -28,6 +28,9 @@ def bracket_check(s):
         elif stack and char in closed_bracket:
             if char == ')' and stack[-1] == '(' or char == ']' and stack[-1] == '[' or char == '}' and stack[-1] == '{':
                 stack.pop()
+            else:
+                is_valid = False
+                return is_valid
 
     if stack:
         print("Not valid parenthesis")

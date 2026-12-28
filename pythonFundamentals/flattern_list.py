@@ -19,5 +19,6 @@ def flattern_list(l1):
     return flattern
 
 data = [1, [2, 3], [4, [5, 6]], 7]
+data = [1, [], [2, [3, []]], 4]
 result = flattern_list(data)
 print(result)

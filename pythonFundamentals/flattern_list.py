@@ -10,9 +10,10 @@ def flattern_list(l1):
     flattern = []
     for num in l1:
         if isinstance(num, list):
-                nested_list = flattern_list(num)
-                for n in nested_list:
-                     flattern.append(n)
+                # nested_list = flattern_list(num)
+                # for n in nested_list:
+                #      flattern.append(n)
+                flattern.extend(flattern_list(num))
         else:
             flattern.append(num)
     return flattern

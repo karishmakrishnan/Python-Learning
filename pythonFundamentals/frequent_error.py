@@ -24,7 +24,7 @@ def frequent_error(error_list,k):
         frequency,
         key=lambda error: (-frequency[error], error)
     )
-
+    print(sorted_codes)
     for error in sorted_codes[:k]:
         result.append(error)
     return result

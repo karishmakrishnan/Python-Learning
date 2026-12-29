@@ -43,4 +43,28 @@ for i in range(len(records)):
                 break
 print(latest_data)
 
-    
+records = [
+ {"id": 101, "name": "A", "updated_at": "2026-01-01"},
+ {"id": 102, "name": "B", "updated_at": "2026-01-02"},
+ {"id": 101, "name": "A1", "updated_at": "2026-01-05"},
+ {"id": 102, "name": "B1", "updated_at": "2026-01-03"}
+]
+
+
+def latest_customer_records(records):
+    latest_records = {}
+
+    # Your logic here
+    for record in records:
+        customer_id = record["id"]
+        update_time = record["updated_at"]
+        if customer_id not in latest_records:
+            latest_records[customer_id] = record
+
+        elif latest_records[customer_id]["updated_at"] < update_time:
+            latest_records[customer_id] = record
+
+    return list(latest_records.values())
+
+new_list = latest_customer_records(records)
+print(new_list)

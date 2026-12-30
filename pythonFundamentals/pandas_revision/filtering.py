@@ -45,3 +45,15 @@ missing_salary = df["Salary"].notna()
 filltered_emp = df[~missing_salary]
 print(df)
 print(filltered_emp)
+
+
+# Three Important dropna() Variations
+# remove row containing any missing value
+df.dropna()
+
+# remove row only when every value is missingdf.dropna(how="all")
+df.dropna(how="all")
+
+# remove rows only when specific value from a column is missing
+
+df.dropna(subset=["Salary"])

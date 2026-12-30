@@ -47,5 +47,7 @@ df = pd.DataFrame({
     "Name": ["Rahul", "Priya", "Arjun"],
     "Salary": [50000, 60000, 70000]
 }, index=[10, 20, 30])
-
 print(df)
+
+print(df.count(df[(df.isna() == True)]))
+

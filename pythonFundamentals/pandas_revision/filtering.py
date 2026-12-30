@@ -1,0 +1,44 @@
+import pandas as pd
+import numpy as np
+
+data = {
+    "EmployeeID": [101, 102, 103, 104],
+    "Name": ["Rahul", "Priya", None, "Sneha"],
+    "Salary": [50000, None, 70000, 60000],
+    "Department": ["IT", "HR", "IT", None]
+}
+
+df = pd.DataFrame(data)
+missing = df.isna()
+missing_count = missing.sum()
+print(df)
+print(missing)
+print(missing_count)
+df["Missing_Salary"] = df["Salary"].isna() #adding new column in existing df
+print(df)
+# Requirement: Display only employees whose Salary is missing.
+missing_salary = df["Salary"].isna()
+
+new_df = df[missing_salary]
+print(new_df)
+
+data = {
+    "EmployeeID": [101, 102, 103, 104],
+    "Name": ["Rahul", "Priya", None, "Sneha"],
+    "Salary": [50000, None, 70000, 60000],
+    "Department": ["IT", "HR", "IT", None]
+}
+
+df = pd.DataFrame(data)
+print(df)
+# Q1. Replace missing values in the Department column with "Unknown".
+df["Department"] = df["Department"].replace(np.nan, "Unknown")
+# Q2. Replace missing values in the Name column with "Not Provided".
+df["Name"] = df["Name"].replace(np.nan, "Not Provided")
+# Q3. Create a new DataFrame containing only
+#  employees whose Salary is not missing.
+filltered_emp = pd.DataFrame()
+missing_salary = df["Salary"].isna()
+filltered_emp = df[~missing_salary]
+print(df)
+print(filltered_emp)

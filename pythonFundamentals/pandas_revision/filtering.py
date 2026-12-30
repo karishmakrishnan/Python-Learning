@@ -35,10 +35,13 @@ print(df)
 df["Department"] = df["Department"].replace(np.nan, "Unknown")
 # Q2. Replace missing values in the Name column with "Not Provided".
 df["Name"] = df["Name"].replace(np.nan, "Not Provided")
+df["Department"] = df["Department"].fillna("Unknown")
+df["Name"] = df["Name"].fillna("Not Provided")
 # Q3. Create a new DataFrame containing only
 #  employees whose Salary is not missing.
 filltered_emp = pd.DataFrame()
 missing_salary = df["Salary"].isna()
+missing_salary = df["Salary"].notna()
 filltered_emp = df[~missing_salary]
 print(df)
 print(filltered_emp)

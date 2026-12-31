@@ -91,3 +91,26 @@ print(new_df2)
 print(new_df)
 print(new_df3)
 print(new_df4)
+
+# astype() to conver Series or Column datatype to another
+
+
+
+df = pd.DataFrame({
+    "EmployeeID": ["101", "102", "103"],
+    "Salary": ["50000", "60000", "70000"],
+    "Experience": [2, 3, 5]
+})
+
+df.info()
+
+new_df = df.astype({
+    "EmployeeID" : int,
+    "Salary" : float
+})
+
+new_df.info()
+
+df["EmployeeID"] = df["EmployeeID"].astype(int, errors='raise')
+df["EmployeeID"] = pd.to_numeric(df["EmployeeID"], errors='coerce') # if any value cannot be converted will be None type
+

@@ -39,3 +39,34 @@ print(sort_index_row)
 
 df.sort_index(ascending=False,inplace=True)
 print(df)
+
+# rename in pandas
+df = pd.DataFrame({
+    "EmpID": [101, 102, 103],
+    "EmpName": ["Rahul", "Priya", "Arjun"],
+    "Sal": [50000, 60000, 70000]
+})
+
+new_df = df.rename({
+    "EmpID" : "EmployeeID",
+    "EmpName": "EmployeeName",
+    "Sal": "Salary"
+}, axis = 1, errors="raise",inplace=False)
+
+new_df = df.rename(columns={
+    "EmpID" : "EmployeeID",
+    "EmpName": "EmployeeName",
+    "Sal": "Salary"
+}, errors="raise",inplace=False)
+
+print(new_df)
+
+df = pd.DataFrame({
+    "EmpID": [101, 102, 103],
+    "EmpName": ["Rahul", "Priya", "Arjun"],
+    "Sal": [50000, 60000, 70000]
+})
+
+new_df2 = df.rename({0:" first",1: "Second",2: "Third"}, axis=0, errors="raise")
+new_df2 = df.rename(index={0:" first",1: "Second",2: "Third"}, errors="raise", inplace=True)
+print(new_df2)

@@ -114,3 +114,35 @@ new_df.info()
 df["EmployeeID"] = df["EmployeeID"].astype(int, errors='raise')
 df["EmployeeID"] = pd.to_numeric(df["EmployeeID"], errors='coerce') # if any value cannot be converted will be None type
 
+# apply() used for applying function or set of rules to df
+
+df = pd.DataFrame({
+    "EmployeeID": [101, 102, 103],
+    "Salary": [50000, 60000, 70000]
+})
+
+def bonus(num):
+    return num * 2.5
+print(df)
+df["bonus_salary"] = df["Salary"].apply(bonus)
+print(df)
+
+df["Salary"] = df["Salary"].apply(lambda x: x+1000)
+print(df)
+
+df["Salary_status"] = df["Salary"].apply(lambda Salary:"High" if Salary>60000 else "Low")
+df["Salary"] = df["Salary"] + 2000
+print(df)
+df["Experience"] = [1,2,3]
+print(df)
+
+def bonus_exp(row):
+    if row["Experience"] > 2:
+        return row["Salary"] * 2.0
+    elif row["Experience"] >= 3:
+        return row["Salary"] * 3.0
+    else:
+        return row["Salary"] * 1.5
+
+df["Experience_bonus"] = df.apply(bonus_exp, axis=1)
+print(df)

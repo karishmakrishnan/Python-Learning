@@ -57,3 +57,25 @@ df.dropna(how="all")
 # remove rows only when specific value from a column is missing
 
 df.dropna(subset=["Salary"])
+
+import pandas as pd
+
+df = pd.DataFrame({
+    "ID": [101, 102, 103, 104, 105],
+    "Name": ["Rahul", None, "Arjun", None, "Sneha"],
+    "Salary": [50000, 60000, None, None, 75000],
+    "Department": ["IT", "HR", None, None, "Finance"]
+})
+
+# Q1. Remove rows where both Name and Salary are missing.
+print(df)
+df.dropna(subset=["Name","Salary"], inplace=True)
+print(df)
+# df.dropna(subset=["Salary"], inplace=True)
+# print(df)
+
+# Q2. Remove rows where either Name or Salary is missing.
+condition  = df["Name"].isna() | df["Salary"].isna()
+df[condition] = df.dropna(subset=["Name","Salary"], inplace=True)
+# Q3. Remove columns where every value is missing.
+df.dropna(inplace=True)

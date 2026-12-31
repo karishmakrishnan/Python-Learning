@@ -70,3 +70,24 @@ df = pd.DataFrame({
 new_df2 = df.rename({0:" first",1: "Second",2: "Third"}, axis=0, errors="raise")
 new_df2 = df.rename(index={0:" first",1: "Second",2: "Third"}, errors="raise", inplace=True)
 print(new_df2)
+
+# drop
+
+df = pd.DataFrame({
+    "EmployeeID": [101, 102, 103, 104],
+    "Name": ["Rahul", "Priya", "Arjun", "Sneha"],
+    "Salary": [50000, 60000, 70000, 55000],
+    "Department": ["IT", "HR", "IT", "Finance"]
+}, index = [10,20,30,40])
+
+print(df)
+
+new_df = df.drop(columns=["Department","Salary"])
+
+new_df2 = df.drop(index=[30, 40])
+new_df3 = df.drop(labels=["EmployeeID"], axis = 1, inplace=False)
+new_df4 = df.drop("Department", axis=1, errors="raise")
+print(new_df2)
+print(new_df)
+print(new_df3)
+print(new_df4)

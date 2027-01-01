@@ -20,7 +20,7 @@ for s in Input:
 # for s in Input:
 #     s_sort = "".join(sorted(s))
 #     anagram_dict[s_sort].append(s)
-print(anagram_dict)
+# print(anagram_dict)
 
 anagram_list = [n for n in anagram_dict.values()]
 print(anagram_list)

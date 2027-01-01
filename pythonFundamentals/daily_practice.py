@@ -92,6 +92,20 @@ def missing_num(nums):
 
 print("The missing number in the given list: ", missing_num(data))
 
+# 06. Group anagrams
+# Given a list of words, group words that are anagrams of one another. The order of groups does not matter.
+# Input: ['eat', 'tea', 'tan', 'ate', 'nat', 'bat']  |  Output: groups equivalent to [['eat','tea','ate'], ['tan','nat'], ['bat']]
+# Focus: Dictionary keys, sorting, tuples
+# Your approach / notes: __________________________________________________________
+
+
+
+
+# ____________________________________________________________________________
+# 07. Longest consecutive sequence
+# Given an unsorted list of integers, return the length of the longest run of consecutive values. Aim for O(n) time.
+# Input: [100, 4, 200, 1, 3, 2]  |  Output: 4
+# Focus: Sets, sequence boundaries, complexity
 
 
 

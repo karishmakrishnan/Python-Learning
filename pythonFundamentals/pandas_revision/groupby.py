@@ -44,3 +44,28 @@ df_salary_location_agg = df.groupby(['Department', 'Location']).agg(
                                                       Emp_Count = ("Employee", "count")      
 )
 print(df_salary_location_agg)
+
+import pandas as pd
+import numpy as np
+
+data = {
+    'Employee': ['A', 'B', 'C', 'D', 'E', 'F'],
+    'Department': ['IT', 'HR', 'IT', 'HR', 'IT', 'HR'],
+    'Salary': [50000, 40000, np.nan, 45000, 70000, np.nan]
+}
+
+df = pd.DataFrame(data)
+
+print(df)
+
+df_emp_size = df.groupby('Department')['Salary'].size()
+print(df_emp_size)
+df_emp_count = df.groupby('Department')['Salary'].count()
+print(df_emp_count)
+
+df_emp_couts = df.groupby('Department', as_index= False).agg(
+                                        Dept_Sal_Szie = ("Salary", "size"),
+                                        Dept_Sal_Count = ("Salary", "count")
+)
+
+print(df_emp_couts)

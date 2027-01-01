@@ -19,3 +19,12 @@ print(df)
 df["cum_sum"] = df.groupby('Department')['Salary'].transform('cumsum')
 print(df)
 
+# filter in groupby
+
+result  =  df.groupby('Department', as_index=False).filter(
+                                lambda group: group['Salary'].mean() > 50000
+)
+
+print(result)
+dept_count = df.groupby('Department', as_index=False).filter( lambda group: len(group) > 2)
+print(dept_count)

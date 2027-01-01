@@ -26,5 +26,5 @@ result  =  df.groupby('Department', as_index=False).filter(
 )
 
 print(result)
-dept_count = df.groupby('Department', as_index=False).filter( lambda group: len(group) > 2)
-print(dept_count)
+dept_count = df.groupby('Department').filter( lambda group: len(group) > 2)
+print(dept_count.reset_index(drop=True))
